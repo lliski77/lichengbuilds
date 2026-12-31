@@ -1,0 +1,1 @@
+Temporary permission check for portfolio rebuild. This file will be removed.
