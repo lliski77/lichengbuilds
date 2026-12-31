@@ -11,7 +11,7 @@ A responsive, project-first engineering portfolio for Licheng Liu. The site focu
 - `projects/` — five project case-study READMEs and documented reference code.
 - `DEPLOY.md` — deployment and asset notes.
 
-The portrait is displayed only in the About section, not in the hero or social-preview metadata. Social preview metadata uses the existing `assets/images/og.png`.
+The original 592×1128 portrait is displayed only in the About section, at its natural proportions and without image filters. Social preview metadata uses the existing `assets/images/og.png`.
 
 ## Original media
 
