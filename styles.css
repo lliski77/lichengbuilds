@@ -150,3 +150,30 @@ h1,h2,h3,p{margin-top:0}
 .js-reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.js-reveal{opacity:1!important;transform:none!important;transition:none!important}.printer-stage{transform:none!important;transition:none!important}}
 @media(max-width:650px){.hero{min-height:0;padding-bottom:72px}.hero-lab-wrap{box-shadow:9px 10px 0 #e7e5db}.printer-stage{transform:none!important}.printer-coordinate{font-size:6px}.lab-data strong{font-size:8px}.oled-copy p{max-width:155px}.oled-screen-demo{width:101px;height:50px}}
+
+/* About section portrait: original image retained at its full 4:5 source resolution */
+.about-layout-photo{grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:clamp(42px,7vw,96px);align-items:center}
+.about-photo{width:100%;max-width:390px;margin:0;position:relative}
+.about-photo-frame{position:relative;padding:11px;background:#f4f1e8;border:1px solid #d5d6ca;box-shadow:15px 16px 0 #d9dbd0;overflow:hidden}
+.about-photo-frame img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 43%;filter:none}
+.about-photo-mark{position:absolute;right:23px;bottom:23px;width:42px;height:42px;display:grid;place-items:center;background:#314b3c;color:#f5f3ed;border:1px solid #f5f3ed88;border-radius:50%;font:17px var(--serif);letter-spacing:-.08em;box-shadow:0 3px 12px #1c2c2233}
+.about-photo figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:19px;color:#848b80;font:7px var(--mono);letter-spacing:.12em}
+.about-copy-column{min-width:0}
+.about-copy-column .about-heading{margin-bottom:31px}
+.about-copy-column .about-body{max-width:640px;padding-top:0}
+.about-copy-column .about-body .about-lead{max-width:610px}
+@media(max-width:850px){
+  .about-layout-photo{grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:34px}
+  .about-photo-frame{padding:8px;box-shadow:10px 11px 0 #d9dbd0}
+  .about-photo figcaption{font-size:6px;flex-wrap:wrap}
+  .about-copy-column .about-heading h2{font-size:clamp(40px,5vw,56px)}
+}
+@media(max-width:650px){
+  .about-layout-photo{display:grid;grid-template-columns:1fr;gap:31px}
+  .about-photo{width:min(100%,310px);margin:0 auto}
+  .about-photo-frame{padding:9px;box-shadow:10px 11px 0 #d9dbd0}
+  .about-photo figcaption{font-size:7px}
+  .about-copy-column .about-heading{margin-bottom:23px}
+  .about-copy-column .about-heading h2{font-size:48px}
+  .about-copy-column .about-body{padding-top:0}
+}

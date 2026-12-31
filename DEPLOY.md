@@ -6,7 +6,7 @@ This portfolio is published with GitHub Pages from the repository root on the `m
 
 The website uses the five original demonstration videos and poster images in `assets/videos/` and `assets/posters/`. Preserve those directories when updating the site. The social preview image is `assets/images/og.png`.
 
-The site no longer references or displays a personal portrait.
+The personal portrait is used only in the About section at `assets/images/licheng-about.webp`; it is not used as the social-preview image.
 
 ## Project source notes
 
