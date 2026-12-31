@@ -1,187 +1,81 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06080b" />
-    <meta name="description" content="Arduino and electronics projects by Licheng Liu, a high school student from Philadelphia, PA who wants to become an engineer." />
-    <meta property="og:title" content="Licheng Liu — Electronics Projects" />
-    <meta property="og:description" content="Five Arduino and electronics projects built by high school student Licheng Liu." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://lliski77.github.io/lichengbuilds/" />
-    <meta property="og:image" content="https://lliski77.github.io/lichengbuilds/assets/images/og.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Licheng Liu — Electronics Projects" />
-    <meta name="twitter:description" content="Five Arduino and electronics projects built by high school student Licheng Liu." />
-    <meta name="twitter:image" content="https://lliski77.github.io/lichengbuilds/assets/images/og.png" />
-    <title>Licheng Liu — Student Engineer & Maker</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <canvas id="field" aria-hidden="true"></canvas>
-    <div class="noise" aria-hidden="true"></div>
-
-    <header class="nav-shell">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="mark" href="#top" aria-label="Licheng Liu, home"><span>LL</span><i></i></a>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#projects">Projects <span>05</span></a>
-          <a class="nav-contact" href="https://www.instagram.com/ll_ski77/" target="_blank" rel="noreferrer">Say hello ↗</a>
-        </div>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-kicker reveal"><span class="live-dot"></span> Philadelphia, PA <span class="slash">/</span> Signal online</div>
-        <div class="hero-copy">
-          <p class="eyebrow reveal">Hey, I'm</p>
-          <h1 id="hero-title" class="reveal"><span>Licheng</span> <span class="name-accent">Liu.</span></h1>
-          <p class="hero-intro reveal">I'm a high school student from <em>Philadelphia, PA</em>, driven to be an engineer.</p>
-        </div>
-        <div class="hero-bottom reveal">
-          <a class="scroll-cue" href="#about"><span>Explore the circuit</span><i>↓</i></a>
-          <div class="hero-socials" aria-label="Social profiles">
-            <a href="https://www.instagram.com/ll_ski77/" target="_blank" rel="noreferrer" aria-label="Instagram">IG <span>↗</span></a>
-            <a href="https://www.tiktok.com/@burgerwitnohoneym" target="_blank" rel="noreferrer" aria-label="TikTok">TK <span>↗</span></a>
-            <a href="https://github.com/lliski77" target="_blank" rel="noreferrer" aria-label="GitHub">GH <span>↗</span></a>
-          </div>
-        </div>
-        <div class="energy-orb" aria-hidden="true"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
-      </section>
-
-      <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <div class="section-label reveal"><span>01</span> About me</div>
-        <div class="about-grid">
-          <h2 id="about-title" class="reveal">I like building<br /><span>real things.</span></h2>
-          <div class="about-copy reveal">
-            <p>I'm Licheng, a high school student from Philadelphia, PA. I enjoy working with Arduino, ESP32 boards, displays, sensors, and whatever else helps me turn an idea into something I can actually use.</p>
-            <p>Most of my projects start with me wondering if I can make something work. I build it, run into problems, fix them, and learn a lot along the way. I hope to keep improving these skills and study engineering in college.</p>
-            <div class="status-row"><span>What I'm learning</span><strong>ESP32 · Arduino · OpenCV</strong></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
-        <div class="projects-head">
-          <div class="section-label reveal"><span>02</span> Electronics</div>
-          <h2 id="projects-title" class="reveal">Five Arduino<br /><span>projects.</span></h2>
-          <p class="reveal">Click a video to see each project work.</p>
-        </div>
-
-        <article class="project reveal" data-project="01">
-          <div class="project-visual">
-            <video preload="metadata" playsinline poster="assets/posters/animated-eyes.jpg" aria-label="Animated OLED eyes and Pong demo">
-              <source src="assets/videos/animated-eyes.mp4" type="video/mp4" />
-            </video>
-            <button class="play-button" type="button" aria-label="Play Animated Eyes video"><span class="play-icon">▶</span><span class="play-label">Play project</span></button>
-            <div class="video-status"><span>01</span><span>OLED / INTERACTION</span></div>
-          </div>
-          <div class="project-info">
-            <div class="project-number">PROJECT 01 / 05</div>
-            <h3>Animated Eyes<br /><span>+ Pong</span></h3>
-            <p class="project-hook">Animated eyes and a playable Pong game on one small OLED screen.</p>
-            <p class="project-description">I made this project with an ESP32 and a 0.96-inch OLED display. Buttons control the different eye animations, and another button switches the screen into a classic Pong game. The game is controlled with a joystick. I programmed everything in the Arduino IDE.</p>
-            <div class="project-meta"><span>ESP32</span><span>OLED</span><span>Arduino IDE</span><span>Joystick</span></div>
-            <button class="source-soon" type="button" disabled><span>Source</span><small>Coming soon</small></button>
-          </div>
-        </article>
-
-        <article class="project project-reverse reveal" data-project="02">
-          <div class="project-visual">
-            <video preload="metadata" playsinline poster="assets/posters/malcolm-todd.jpg" aria-label="Malcolm Todd synchronized lyrics display demo">
-              <source src="assets/videos/malcolm-todd-lyrics.mp4" type="video/mp4" />
-            </video>
-            <button class="play-button" type="button" aria-label="Play I Saw Your Face lyrics display video"><span class="play-icon">▶</span><span class="play-label">Play project</span></button>
-            <div class="video-status"><span>02</span><span>LCD / MUSIC</span></div>
-          </div>
-          <div class="project-info">
-            <div class="project-number">PROJECT 02 / 05</div>
-            <h3>I Saw Your Face<br /><span>Lyric Display</span></h3>
-            <p class="project-hook">Lyrics from “I Saw Your Face” timed to the song on a 16×2 LCD.</p>
-            <p class="project-description">I used an Arduino Uno and a 16×2 LCD to display lyrics from “I Saw Your Face” by Malcolm Todd. I timed each line in the code so the words change along with the song. The hardest part was getting the timing right and fitting the lyrics on such a small screen.</p>
-            <div class="project-meta"><span>Arduino Uno</span><span>16×2 LCD</span><span>C++</span><span>Timing</span></div>
-            <button class="source-soon" type="button" disabled><span>Source</span><small>Coming soon</small></button>
-          </div>
-        </article>
-
-        <article class="project reveal" data-project="03">
-          <div class="project-visual">
-            <video preload="metadata" playsinline poster="assets/posters/dino-game.jpg" aria-label="Joystick controlled LCD Dino game demo">
-              <source src="assets/videos/dino-game.mp4" type="video/mp4" />
-            </video>
-            <button class="play-button" type="button" aria-label="Play LCD Dino game video"><span class="play-icon">▶</span><span class="play-label">Play project</span></button>
-            <div class="video-status"><span>03</span><span>LCD / GAME</span></div>
-          </div>
-          <div class="project-info">
-            <div class="project-number">PROJECT 03 / 05</div>
-            <h3>LCD<br /><span>Dino Game</span></h3>
-            <p class="project-hook">A joystick-controlled Dino game running on a 16×2 LCD.</p>
-            <p class="project-description">This is my version of the classic Dino game, made with an Arduino Uno and a 16×2 LCD. You use a joystick to make the dinosaur jump over obstacles. I added the game loop, score, collision detection, and custom LCD characters in the Arduino code.</p>
-            <div class="project-meta"><span>Arduino Uno</span><span>16×2 LCD</span><span>Joystick</span><span>Game Logic</span></div>
-            <button class="source-soon" type="button" disabled><span>Source</span><small>Coming soon</small></button>
-          </div>
-        </article>
-
-        <article class="project project-reverse reveal" data-project="04">
-          <div class="project-visual">
-            <video preload="metadata" playsinline poster="assets/posters/oled-lyrics.jpg" aria-label="Damned synchronized OLED lyrics display demo">
-              <source src="assets/videos/oled-lyrics.mp4" type="video/mp4" />
-            </video>
-            <button class="play-button" type="button" aria-label="Play Damned OLED lyrics video"><span class="play-icon">▶</span><span class="play-label">Play project</span></button>
-            <div class="video-status"><span>04</span><span>OLED / TYPOGRAPHY</span></div>
-          </div>
-          <div class="project-info">
-            <div class="project-number">PROJECT 04 / 05</div>
-            <h3>Damned<br /><span>Lyric Display</span></h3>
-            <p class="project-hook">Lyrics from “Damned” by Miguel playing in sync on a small OLED.</p>
-            <p class="project-description">I used an ESP32 and a 0.96-inch OLED display to show lyrics from “Damned” by Miguel. The lyrics are timed to the song, with small text animations between lines. This project helped me learn more about OLED graphics and timing with the ESP32.</p>
-            <div class="project-meta"><span>ESP32</span><span>OLED</span><span>Arduino IDE</span><span>Lyrics</span></div>
-            <button class="source-soon" type="button" disabled><span>Source</span><small>Coming soon</small></button>
-          </div>
-        </article>
-
-        <article class="project reveal" data-project="05">
-          <div class="project-visual">
-            <video preload="metadata" playsinline poster="assets/posters/hand-tracking.jpg" aria-label="Real-time hand tracking LED control demo">
-              <source src="assets/videos/hand-tracking-led.mp4" type="video/mp4" />
-            </video>
-            <button class="play-button" type="button" aria-label="Play hand tracking LED control video"><span class="play-icon">▶</span><span class="play-label">Play project</span></button>
-            <div class="video-status"><span>05</span><span>VISION / PHYSICAL OUTPUT</span></div>
-          </div>
-          <div class="project-info">
-            <div class="project-number">PROJECT 05 / 05</div>
-            <h3>LED<br /><span>Hand Tracking</span></h3>
-            <p class="project-hook">My hand controls LEDs in real time based on how many fingers I hold up.</p>
-            <p class="project-description">I used OpenCV and MediaPipe to track my hand through a webcam and count how many fingers are raised. Python sends that number to an Arduino Uno, which turns on the matching number of LEDs. It was a fun way to connect computer vision with a real electronics project.</p>
-            <div class="project-meta"><span>OpenCV</span><span>MediaPipe</span><span>Arduino Uno</span><span>Python</span></div>
-            <button class="source-soon" type="button" disabled><span>Source</span><small>Coming soon</small></button>
-          </div>
-        </article>
-      </section>
-
-      <section class="closing section-pad" aria-labelledby="closing-title">
-        <div class="closing-bolt" aria-hidden="true">ϟ</div>
-        <div class="section-label reveal"><span>03</span> More projects</div>
-        <h2 id="closing-title" class="reveal">More coming<br /><span>soon.</span></h2>
-        <p class="reveal">I'm working on more Arduino and electronics projects now.</p>
-        <div class="closing-links reveal">
-          <a href="https://www.instagram.com/ll_ski77/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
-          <a href="https://www.tiktok.com/@burgerwitnohoneym" target="_blank" rel="noreferrer">TikTok <span>↗</span></a>
-          <a href="https://github.com/lliski77" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>© <span id="year"></span> Licheng Liu</span>
-      <span>Designed like a circuit: every detail connected.</span>
-      <a href="#top">Back to top ↑</a>
-    </footer>
-  </body>
-</html>
+Licheng Liu — Engineering & Builds
+Skip to content
+LLLICHENG LIU
+Projects 05
+About
+GitHub ↗
+ProjectsAboutGitHub ↗
+STUDENT ENGINEER & BUILDER PHILADELPHIA, PA
+Curious by
+nature.
+Built to make.
+Hey, I’m Licheng. I’m a high school student who likes turning ideas into things I can wire up, code, test, and hold in my hands.
+Explore my projects ↓
+View GitHub ↗
+LEARNING IN PUBLIC · BUILDING ONE PROJECT AT A TIME
+LLENGINEERING
+PORTFOLIO
+01 / ABOUT THE BUILDEREST. 2026
+001 — 005
+WHAT I LIKE TO BUILD
+Embedded systems · Electronics · Computer vision · Small useful experiments
+✳
+01 / SELECTED WORK
+Things I’ve made.
+Five hands-on projects, documented with the demo videos I filmed and reference code you can explore.
+Your browser does not support embedded video. Open the video.
+01 / INTERACTIVE DISPLAY
+ESP32OLEDARDUINO IDE
+Animated Eyes + Pong
+01
+A tiny OLED display with personality. Switch between animated eye expressions and a joystick-controlled Pong game.
+I combined a small ESP32 display project with a simple game mode. Buttons switch the display behavior, while the joystick controls the game. The original eye animation came from a public GitHub project, but I have not verified the exact repository. The linked sketch is a separate reference implementation, not the recovered original animation package.
+Build notes ↗Reference code ↗
+Your browser does not support embedded video.
+02 / LCD + TIMING
+ARDUINO UNO16×2 LCDC++
+I Saw Your Face / LCD
+02
+A small character display that changes lines in time with “I Saw Your Face” by Malcolm Todd.
+I used an Arduino Uno and a 16×2 LCD, then tuned the timing so each line appears with the music. The reference sketch uses replaceable text cues rather than republishing the song’s lyrics.
+Build notes ↗Reference code ↗
+Your browser does not support embedded video.
+03 / EMBEDDED GAME
+ARDUINO UNO16×2 LCDJOYSTICK
+LCD Dino Game
+03
+A miniature endless-runner inspired by the familiar browser Dino game, played with a joystick.
+The Arduino updates the display, moves obstacles, tracks the score, and checks whether the dinosaur clears an obstacle. Custom LCD characters make the tiny screen work as a game display.
+Build notes ↗Reference code ↗
+Your browser does not support embedded video.
+04 / OLED + ANIMATION
+ESP320.96″ OLEDARDUINO IDE
+Damned / OLED
+04
+A second music-synced display experiment, this time using a compact OLED and text animation.
+I timed the on-screen text to “Damned” by Miguel and experimented with transitions between lines. The reference sketch leaves the cue text editable so the original timing approach can be reused.
+Build notes ↗Reference code ↗
+Your browser does not support embedded video.
+05 / COMPUTER VISION
+PYTHONOPENCVMEDIAPIPEARDUINO UNO
+LED Hand Tracking
+05
+A webcam counts raised fingers in real time, then sends the count to an Arduino to control five LEDs.
+The laptop handles camera input and hand landmarks with OpenCV and MediaPipe. Python sends the detected finger count over USB serial, and the Arduino turns on the corresponding number of LEDs. I built and ran the Python side in VS Code and used the Mac terminal for the development environment.
+Build notes ↗Python code ↗Arduino code ↗
+NOTE The videos are my original project demonstrations. The code linked here is documented reference code where my original working files were not available; see each README for what is confirmed and what is reconstructed.
+02 / A LITTLE ABOUT ME
+Learning by
+taking things apart.
+I enjoy the point where software meets something physical: a screen that reacts, a sensor that reads the room, or a few LEDs responding to a hand gesture.
+Most of these builds started as small experiments. I learn by trying an idea, debugging what does not work, and improving it until the hardware and code come together. I’m interested in continuing to explore electrical and mechanical engineering, embedded systems, and applied computing.
+TOOLS & TOPICS I’VE EXPLORED
+ArduinoESP32PythonC++OpenCVMediaPipeOLED / LCDSensors
+More code and experiments on GitHub ↗
+✳
+03 / WHAT’S NEXT
+More ideas.
+More things to build.
+This portfolio will grow as I keep experimenting, learning, and documenting new projects.
+Follow along on GitHub ↗
+LLLICHENG LIUMADE WITH CURIOSITY · PHILADELPHIA, PABACK TO TOP ↑© 2026 LICHENG LIU
