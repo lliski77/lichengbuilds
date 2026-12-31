@@ -1,27 +1,31 @@
-# Licheng Builds — portfolio refresh
+# Licheng Builds — interactive portfolio
 
-A redesigned, responsive portfolio for Licheng Liu. The site is intentionally focused on the five projects already featured in the original portfolio, with the original demo videos retained as the main project evidence.
+A responsive, project-first engineering portfolio for Licheng Liu. The site focuses on five hands-on electronics and computer-vision projects, with the original demonstration videos retained as the primary project evidence.
 
 ## What is included
 
-- `index.html`, `styles.css`, `script.js` — the redesigned website.
-- `assets/images/licheng-portrait.webp` — optimized portrait prepared from the photo supplied for the refresh.
-- `projects/` — five project case-study READMEs plus reference code files.
-- `DEPLOY.md` — instructions for applying this package to the existing GitHub Pages repository.
+- `index.html`, `styles.css`, `script.js` — the website and its interactions.
+- An animated, CSS-built 3D-printer scene in the hero, with pause and reprint controls.
+- An interactive OLED expression demo with Idle, Happy, and Wow settings.
+- Pointer tilt on the fabrication visual, plus scroll reveals on project cards.
+- `projects/` — five project case-study READMEs and documented reference code.
+- `DEPLOY.md` — deployment and asset notes.
 
-## Important: preserve the original video assets
+The site no longer displays a personal portrait. Social preview metadata uses the existing `assets/images/og.png`.
 
-The five MP4 videos and the five poster images are already in the existing GitHub repository. This package intentionally does **not** duplicate the large video files. The new page embeds them from their current GitHub Pages URLs, so keep these existing folders when applying the refresh:
+## Original media
+
+The five MP4 demonstration videos and five poster images remain in the repository under:
 
 - `assets/videos/`
 - `assets/posters/`
 
-Keep `assets/images/og.png` as well; the supplied portrait is added alongside it.
+Do not remove those folders when updating the website.
 
 ## Source provenance
 
-The original repository did not contain the sketches/scripts used for the filmed builds. The code in `projects/` is therefore documented reference code reconstructed from the project's written descriptions and available footage. Read each project's README before treating the reference as the original implementation. This is stated directly on the website to avoid overstating authorship or source recovery.
+The original repository did not contain the sketches/scripts used for the filmed builds. The code in `projects/` is therefore documented reference code reconstructed from the project's written descriptions and available footage. It is not represented as the exact original code. Read each project's README for assumptions and attribution notes.
 
-## Design direction
+## Interactive fabrication visual
 
-The refresh borrows the reference portfolio's clear navigation, strong personal introduction, and project-first structure, while using a warmer editorial palette, a more restrained project index, and a shorter About section. It does not add a resume, awards, or statistics section.
+The hero printer is a lightweight HTML/CSS animation, not a live printer feed or a calibrated 3D model. Visitors can pause or restart its motion, tilt the scene with a mouse, and change the OLED face expression shown on the miniature printed enclosure. Motion respects the user's reduced-motion setting.
