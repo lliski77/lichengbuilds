@@ -1,81 +1,187 @@
-Licheng Liu — Engineering & Builds
-Skip to content
-LLLICHENG LIU
-Projects 05
-About
-GitHub ↗
-ProjectsAboutGitHub ↗
-STUDENT ENGINEER & BUILDER PHILADELPHIA, PA
-Curious by
-nature.
-Built to make.
-Hey, I’m Licheng. I’m a high school student who likes turning ideas into things I can wire up, code, test, and hold in my hands.
-Explore my projects ↓
-View GitHub ↗
-LEARNING IN PUBLIC · BUILDING ONE PROJECT AT A TIME
-LLENGINEERING
-PORTFOLIO
-01 / ABOUT THE BUILDEREST. 2026
-001 — 005
-WHAT I LIKE TO BUILD
-Embedded systems · Electronics · Computer vision · Small useful experiments
-✳
-01 / SELECTED WORK
-Things I’ve made.
-Five hands-on projects, documented with the demo videos I filmed and reference code you can explore.
-Your browser does not support embedded video. Open the video.
-01 / INTERACTIVE DISPLAY
-ESP32OLEDARDUINO IDE
-Animated Eyes + Pong
-01
-A tiny OLED display with personality. Switch between animated eye expressions and a joystick-controlled Pong game.
-I combined a small ESP32 display project with a simple game mode. Buttons switch the display behavior, while the joystick controls the game. The original eye animation came from a public GitHub project, but I have not verified the exact repository. The linked sketch is a separate reference implementation, not the recovered original animation package.
-Build notes ↗Reference code ↗
-Your browser does not support embedded video.
-02 / LCD + TIMING
-ARDUINO UNO16×2 LCDC++
-I Saw Your Face / LCD
-02
-A small character display that changes lines in time with “I Saw Your Face” by Malcolm Todd.
-I used an Arduino Uno and a 16×2 LCD, then tuned the timing so each line appears with the music. The reference sketch uses replaceable text cues rather than republishing the song’s lyrics.
-Build notes ↗Reference code ↗
-Your browser does not support embedded video.
-03 / EMBEDDED GAME
-ARDUINO UNO16×2 LCDJOYSTICK
-LCD Dino Game
-03
-A miniature endless-runner inspired by the familiar browser Dino game, played with a joystick.
-The Arduino updates the display, moves obstacles, tracks the score, and checks whether the dinosaur clears an obstacle. Custom LCD characters make the tiny screen work as a game display.
-Build notes ↗Reference code ↗
-Your browser does not support embedded video.
-04 / OLED + ANIMATION
-ESP320.96″ OLEDARDUINO IDE
-Damned / OLED
-04
-A second music-synced display experiment, this time using a compact OLED and text animation.
-I timed the on-screen text to “Damned” by Miguel and experimented with transitions between lines. The reference sketch leaves the cue text editable so the original timing approach can be reused.
-Build notes ↗Reference code ↗
-Your browser does not support embedded video.
-05 / COMPUTER VISION
-PYTHONOPENCVMEDIAPIPEARDUINO UNO
-LED Hand Tracking
-05
-A webcam counts raised fingers in real time, then sends the count to an Arduino to control five LEDs.
-The laptop handles camera input and hand landmarks with OpenCV and MediaPipe. Python sends the detected finger count over USB serial, and the Arduino turns on the corresponding number of LEDs. I built and ran the Python side in VS Code and used the Mac terminal for the development environment.
-Build notes ↗Python code ↗Arduino code ↗
-NOTE The videos are my original project demonstrations. The code linked here is documented reference code where my original working files were not available; see each README for what is confirmed and what is reconstructed.
-02 / A LITTLE ABOUT ME
-Learning by
-taking things apart.
-I enjoy the point where software meets something physical: a screen that reacts, a sensor that reads the room, or a few LEDs responding to a hand gesture.
-Most of these builds started as small experiments. I learn by trying an idea, debugging what does not work, and improving it until the hardware and code come together. I’m interested in continuing to explore electrical and mechanical engineering, embedded systems, and applied computing.
-TOOLS & TOPICS I’VE EXPLORED
-ArduinoESP32PythonC++OpenCVMediaPipeOLED / LCDSensors
-More code and experiments on GitHub ↗
-✳
-03 / WHAT’S NEXT
-More ideas.
-More things to build.
-This portfolio will grow as I keep experimenting, learning, and documenting new projects.
-Follow along on GitHub ↗
-LLLICHENG LIUMADE WITH CURIOSITY · PHILADELPHIA, PABACK TO TOP ↑© 2026 LICHENG LIU
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="Licheng Liu's engineering portfolio: electronics, embedded systems, Arduino, ESP32, and computer vision projects.">
+  <meta property="og:title" content="Licheng Liu — Engineering & Builds">
+  <meta property="og:description" content="Small ideas, real hardware. A collection of electronics and computer-vision projects by Licheng Liu.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lliski77.github.io/lichengbuilds/assets/images/licheng-portrait.webp">
+  <title>Licheng Liu — Engineering & Builds</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Licheng Liu home"><span class="wordmark-mark">LL</span><span>LICHENG LIU</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects <span class="nav-count">05</span></a>
+        <a href="#about">About</a>
+        <a class="nav-github" href="https://github.com/lliski77" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="https://github.com/lliski77" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> STUDENT ENGINEER &amp; BUILDER <span class="eyebrow-place">PHILADELPHIA, PA</span></div>
+        <h1>Curious by<br>nature.<br><em>Built to make.</em></h1>
+        <p class="hero-intro">Hey, I’m Licheng. I’m a high school student who likes turning ideas into things I can wire up, code, test, and hold in my hands.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/lliski77" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>LEARNING IN PUBLIC · BUILDING ONE PROJECT AT A TIME</span></div>
+      </div>
+      <div class="hero-portrait-wrap">
+        <div class="portrait-frame">
+          <img src="assets/images/licheng-portrait.webp" alt="Portrait of Licheng Liu" fetchpriority="high">
+          <div class="portrait-stamp"><span>LL</span><small>ENGINEERING<br>PORTFOLIO</small></div>
+        </div>
+        <div class="portrait-caption"><span>01 / ABOUT THE BUILDER</span><span>EST. 2026</span></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+      </div>
+      <div class="hero-index" aria-hidden="true">001 — 005</div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="wrap strip-inner"><span class="strip-label">WHAT I LIKE TO BUILD</span><p>Embedded systems <b>·</b> Electronics <b>·</b> Computer vision <b>·</b> Small useful experiments</p><span class="strip-star" aria-hidden="true">✳</span></div>
+    </section>
+
+    <section class="projects-section wrap section-space" id="projects">
+      <div class="section-top">
+        <div><div class="section-kicker">01 / SELECTED WORK</div><h2>Things I’ve <em>made.</em></h2></div>
+        <p class="section-lede">Five hands-on projects, documented with the demo videos I filmed and reference code you can explore.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-feature" id="project-01">
+          <div class="project-media media-dark">
+            <video controls playsinline preload="metadata" poster="assets/posters/animated-eyes.jpg" aria-label="Animated Eyes and Pong project demonstration">
+              <source src="assets/videos/animated-eyes.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <span class="media-tag">01 / INTERACTIVE DISPLAY</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>ESP32</span><span>OLED</span><span>ARDUINO IDE</span></div>
+            <div class="project-title-row"><h3>Animated Eyes <span>+ Pong</span></h3><span class="project-index">01</span></div>
+            <p class="project-summary">A tiny OLED display with personality. Switch between animated eye expressions and a joystick-controlled Pong game.</p>
+            <p class="project-detail">I combined a small ESP32 display project with a simple game mode. Buttons switch the display behavior, while the joystick controls the game. The original eye animation came from a public GitHub project, but I have not verified the exact repository. The linked sketch is a separate reference implementation, not the recovered original animation package.</p>
+            <div class="project-links"><a href="projects/01-animated-eyes-pong/README.md">Build notes <span>↗</span></a><a href="projects/01-animated-eyes-pong/animated_eyes_pong.ino">Reference code <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-02">
+          <div class="project-media media-warm">
+            <video controls playsinline preload="metadata" poster="assets/posters/malcolm-todd.jpg" aria-label="16 by 2 LCD lyric display demonstration">
+              <source src="assets/videos/malcolm-todd-lyrics.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <span class="media-tag">02 / LCD + TIMING</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>ARDUINO UNO</span><span>16×2 LCD</span><span>C++</span></div>
+            <div class="project-title-row"><h3>I Saw Your Face <span>/ LCD</span></h3><span class="project-index">02</span></div>
+            <p class="project-summary">A small character display that changes lines in time with “I Saw Your Face” by Malcolm Todd.</p>
+            <p class="project-detail">I used an Arduino Uno and a 16×2 LCD, then tuned the timing so each line appears with the music. The reference sketch uses replaceable text cues rather than republishing the song’s lyrics.</p>
+            <div class="project-links"><a href="projects/02-lcd-lyric-display/README.md">Build notes <span>↗</span></a><a href="projects/02-lcd-lyric-display/lcd_lyrics.ino">Reference code <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-03">
+          <div class="project-media media-green">
+            <video controls playsinline preload="metadata" poster="assets/posters/dino-game.jpg" aria-label="Joystick controlled LCD Dino Game demonstration">
+              <source src="assets/videos/dino-game.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <span class="media-tag">03 / EMBEDDED GAME</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>ARDUINO UNO</span><span>16×2 LCD</span><span>JOYSTICK</span></div>
+            <div class="project-title-row"><h3>LCD Dino <span>Game</span></h3><span class="project-index">03</span></div>
+            <p class="project-summary">A miniature endless-runner inspired by the familiar browser Dino game, played with a joystick.</p>
+            <p class="project-detail">The Arduino updates the display, moves obstacles, tracks the score, and checks whether the dinosaur clears an obstacle. Custom LCD characters make the tiny screen work as a game display.</p>
+            <div class="project-links"><a href="projects/03-lcd-dino-game/README.md">Build notes <span>↗</span></a><a href="projects/03-lcd-dino-game/dino_game.ino">Reference code <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-04">
+          <div class="project-media media-lilac">
+            <video controls playsinline preload="metadata" poster="assets/posters/oled-lyrics.jpg" aria-label="ESP32 OLED lyric display demonstration">
+              <source src="assets/videos/oled-lyrics.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <span class="media-tag">04 / OLED + ANIMATION</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>ESP32</span><span>0.96″ OLED</span><span>ARDUINO IDE</span></div>
+            <div class="project-title-row"><h3>Damned <span>/ OLED</span></h3><span class="project-index">04</span></div>
+            <p class="project-summary">A second music-synced display experiment, this time using a compact OLED and text animation.</p>
+            <p class="project-detail">I timed the on-screen text to “Damned” by Miguel and experimented with transitions between lines. The reference sketch leaves the cue text editable so the original timing approach can be reused.</p>
+            <div class="project-links"><a href="projects/04-oled-lyric-display/README.md">Build notes <span>↗</span></a><a href="projects/04-oled-lyric-display/oled_lyrics.ino">Reference code <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card project-feature" id="project-05">
+          <div class="project-media media-blue">
+            <video controls playsinline preload="metadata" poster="assets/posters/hand-tracking.jpg" aria-label="Hand tracking controlling LEDs demonstration">
+              <source src="assets/videos/hand-tracking-led.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <span class="media-tag">05 / COMPUTER VISION</span>
+          </div>
+          <div class="project-content">
+            <div class="project-meta"><span>PYTHON</span><span>OPENCV</span><span>MEDIAPIPE</span><span>ARDUINO UNO</span></div>
+            <div class="project-title-row"><h3>LED Hand <span>Tracking</span></h3><span class="project-index">05</span></div>
+            <p class="project-summary">A webcam counts raised fingers in real time, then sends the count to an Arduino to control five LEDs.</p>
+            <p class="project-detail">The laptop handles camera input and hand landmarks with OpenCV and MediaPipe. Python sends the detected finger count over USB serial, and the Arduino turns on the corresponding number of LEDs. I built and ran the Python side in VS Code and used the Mac terminal for the development environment.</p>
+            <div class="project-links"><a href="projects/05-led-hand-tracking/README.md">Build notes <span>↗</span></a><a href="projects/05-led-hand-tracking/hand_tracking.py">Python code <span>↗</span></a><a href="projects/05-led-hand-tracking/arduino_led_receiver.ino">Arduino code <span>↗</span></a></div>
+          </div>
+        </article>
+      </div>
+      <p class="project-footnote"><span>NOTE</span> The videos are my original project demonstrations. The code linked here is documented reference code where my original working files were not available; see each README for what is confirmed and what is reconstructed.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="wrap about-layout">
+        <div class="about-heading"><div class="section-kicker">02 / A LITTLE ABOUT ME</div><h2>Learning by<br><em>taking things apart.</em></h2></div>
+        <div class="about-body">
+          <p class="about-lead">I enjoy the point where software meets something physical: a screen that reacts, a sensor that reads the room, or a few LEDs responding to a hand gesture.</p>
+          <p>Most of these builds started as small experiments. I learn by trying an idea, debugging what does not work, and improving it until the hardware and code come together. I’m interested in continuing to explore electrical and mechanical engineering, embedded systems, and applied computing.</p>
+          <div class="toolkit"><div class="toolkit-label">TOOLS &amp; TOPICS I’VE EXPLORED</div><div class="tool-pills"><span>Arduino</span><span>ESP32</span><span>Python</span><span>C++</span><span>OpenCV</span><span>MediaPipe</span><span>OLED / LCD</span><span>Sensors</span></div></div>
+          <a class="about-github" href="https://github.com/lliski77" target="_blank" rel="noopener noreferrer">More code and experiments on GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section wrap">
+      <div class="closing-mark" aria-hidden="true">✳</div>
+      <div class="section-kicker">03 / WHAT’S NEXT</div>
+      <h2>More ideas.<br><em>More things to build.</em></h2>
+      <p>This portfolio will grow as I keep experimenting, learning, and documenting new projects.</p>
+      <a class="button button-dark" href="https://github.com/lliski77" target="_blank" rel="noopener noreferrer">Follow along on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a class="wordmark" href="#top"><span class="wordmark-mark">LL</span><span>LICHENG LIU</span></a>
+    <span>MADE WITH CURIOSITY · PHILADELPHIA, PA</span>
+    <a href="#top">BACK TO TOP ↑</a>
+    <span class="copyright">© <span id="year">2026</span> LICHENG LIU</span>
+  </div></footer>
+</body>
+</html>
