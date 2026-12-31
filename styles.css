@@ -177,3 +177,236 @@ h1,h2,h3,p{margin-top:0}
   .about-copy-column .about-heading h2{font-size:48px}
   .about-copy-column .about-body{padding-top:0}
 }
+
+
+/* Currently Working On — active projects and recent research contributions */
+.current-section{
+  background:#e9e8df;
+  border-top:1px solid #d9d7cd;
+  border-bottom:1px solid #d9d7cd;
+}
+.current-section-inner{padding-top:112px;padding-bottom:112px}
+.current-section-top{margin-bottom:42px}
+.current-grid{display:grid;grid-template-columns:1fr;gap:20px}
+.current-entry{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);
+  align-items:center;
+  gap:clamp(28px,4.2vw,54px);
+  min-width:0;
+  padding:30px;
+  background:#f8f7f1;
+  border:1px solid #d7d9cf;
+}
+.current-entry-imaple{background:#f5f4ed}
+.current-entry-copy{min-width:0}
+.current-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px}
+.current-stage{
+  display:inline-flex;
+  align-items:center;
+  padding:5px 9px;
+  border:1px solid #c5d0c2;
+  border-radius:30px;
+  background:#e9eee6;
+  color:#38543e;
+  font:8px var(--mono);
+  letter-spacing:.09em;
+}
+.current-stage-research{background:#edf0ed;border-color:#cbd4cf;color:#4b6158}
+.current-stage-planning{background:#f4ece3;border-color:#ddc6b2;color:#8d5d3e}
+.current-category{font:8px var(--mono);letter-spacing:.1em;color:#858d83}
+.current-title{
+  margin:0;
+  font-size:clamp(25px,2.65vw,34px);
+  line-height:1.13;
+  letter-spacing:-.055em;
+  font-weight:700;
+}
+.current-title span{
+  color:var(--green);
+  font:500 .88em/1.2 var(--serif);
+  font-style:italic;
+  letter-spacing:-.025em;
+}
+.current-title-science{font-size:clamp(22px,2.35vw,30px);line-height:1.17}
+.current-lead{
+  max-width:590px;
+  margin:17px 0 9px;
+  color:var(--ink);
+  font:500 18px/1.55 var(--serif);
+}
+.current-detail{
+  max-width:610px;
+  margin:0;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
+}
+.current-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.current-tags span{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid #d2d6cc;
+  border-radius:30px;
+  padding:6px 10px;
+  color:#536158;
+  font:8px var(--mono);
+  letter-spacing:.02em;
+}
+.current-visual{
+  min-width:0;
+  padding:22px;
+  border:1px solid #d8dbd0;
+  background:#eff0e9;
+}
+.current-visual-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:17px;
+  color:#7b867b;
+  font:8px var(--mono);
+  letter-spacing:.1em;
+}
+.current-visual-heading span:last-child{color:#a1a69d;text-align:right}
+.design-loop{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 17px minmax(0,1fr) 17px minmax(0,1fr);
+  gap:5px;
+  align-items:stretch;
+}
+.loop-step{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-width:0;
+  min-height:164px;
+  padding:13px 10px 11px;
+  background:#f8f8f2;
+  border:1px solid #d9ddd2;
+}
+.loop-number{color:#c17852;font:8px var(--mono);letter-spacing:.08em}
+.loop-icon{width:42px;height:42px;margin:8px 0 9px;fill:none;stroke:#536b55;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.loop-step strong{font:8px var(--mono);letter-spacing:.065em;color:#34493a}
+.loop-step small{margin-top:5px;color:#7c857b;font-size:9px;line-height:1.45}
+.loop-arrow{align-self:center;text-align:center;color:#c17852;font-size:16px}
+.current-visual-note{
+  margin:15px 0 0;
+  color:#899188;
+  font-size:9px;
+  line-height:1.65;
+}
+.current-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;max-width:420px}
+.current-metric{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:12px 13px;
+  border-left:2px solid #718a72;
+  background:#efefe8;
+}
+.current-metric strong{color:#334a39;font:500 25px/1 var(--serif);letter-spacing:-.04em}
+.current-metric span{color:#788178;font:8px/1.45 var(--mono);letter-spacing:.035em}
+.pair-showcase{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair-sample{
+  position:relative;
+  min-width:0;
+  padding:8px;
+  background:#f8f8f2;
+  border:1px solid #d8dcd2;
+}
+.pair-label{display:block;margin:0 0 6px;color:#6d796e;font:7px var(--mono);letter-spacing:.07em}
+.pair-sample svg{display:block;width:100%;height:auto;aspect-ratio:180/104;border-radius:3px}
+.pair-sample small{display:block;margin-top:5px;color:#899188;font-size:8px}
+.dataset-pipeline{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 13px minmax(0,1fr) 13px minmax(0,1fr) 13px minmax(0,1fr);
+  align-items:center;
+  gap:3px;
+  margin-top:15px;
+  padding:11px 9px;
+  background:#f8f8f2;
+  border:1px solid #d8dcd2;
+}
+.dataset-pipeline>div{min-width:0;display:flex;flex-direction:column;gap:4px}
+.dataset-pipeline>div span{color:#c17852;font:7px var(--mono)}
+.dataset-pipeline>div strong{color:#536258;font:7px/1.4 var(--mono);letter-spacing:.01em}
+.dataset-pipeline>i{color:#c17852;font-size:10px;font-style:normal;text-align:center}
+.current-stage-note{
+  margin:18px 0 0;
+  padding:10px 12px;
+  border-left:2px solid #c17852;
+  background:#f2eee7;
+  color:#7c776d;
+  font-size:10px;
+  line-height:1.6;
+}
+.current-stage-note strong{color:#5e554b}
+.current-visual-science{background:#edf0e9}
+.science-system-diagram{display:block;width:100%;height:auto;overflow:visible}
+.science-system-diagram .diagram-kicker{fill:#78867a;font:7px var(--mono);letter-spacing:.08em}
+.science-system-diagram .diagram-main{fill:#405346;font:10px var(--sans);font-weight:700}
+.science-system-diagram .diagram-sub{fill:#778378;font:7px var(--mono)}
+.science-system-diagram .diagram-note{fill:#8b938a;font:8px var(--mono)}
+.current-section-footnote{
+  margin:27px 0 0;
+  padding-top:16px;
+  border-top:1px solid #d0d2c8;
+  color:#828980;
+  font-size:10px;
+  line-height:1.7;
+}
+.current-section-footnote span{margin-right:10px;color:var(--orange);font:8px var(--mono);letter-spacing:.1em}
+
+@media(max-width:950px){
+  .current-entry{grid-template-columns:1fr;gap:22px;padding:26px}
+  .current-entry-copy{max-width:760px}
+  .current-visual{width:100%}
+}
+@media(max-width:650px){
+  .current-section-inner{padding-top:76px;padding-bottom:78px}
+  .current-section-top{align-items:flex-start;flex-direction:column;gap:16px;margin-bottom:28px}
+  .current-grid{gap:14px}
+  .current-entry{padding:18px;gap:19px}
+  .current-meta{gap:7px;margin-bottom:12px}
+  .current-category{font-size:7px}
+  .current-title{font-size:27px}
+  .current-title-science{font-size:23px}
+  .current-lead{font-size:17px;margin-top:14px}
+  .current-detail{font-size:11px}
+  .current-tags{gap:6px;margin-top:17px}
+  .current-tags span{font-size:7px;padding:6px 8px}
+  .current-visual{padding:14px}
+  .current-visual-heading{font-size:7px;align-items:flex-start}
+  .design-loop{grid-template-columns:1fr;gap:7px}
+  .loop-step{min-height:0;display:grid;grid-template-columns:27px 38px 1fr;grid-template-rows:auto auto;align-items:center;column-gap:8px;padding:9px}
+  .loop-number{grid-row:1 / span 2}
+  .loop-icon{grid-column:2;grid-row:1 / span 2;width:34px;height:34px;margin:0}
+  .loop-step strong{grid-column:3;grid-row:1;font-size:8px}
+  .loop-step small{grid-column:3;grid-row:2;margin-top:2px}
+  .loop-arrow{transform:rotate(90deg);line-height:12px}
+  .current-metrics{gap:7px;margin-top:17px}
+  .current-metric{padding:10px}
+  .current-metric strong{font-size:22px}
+  .current-metric span{font-size:7px}
+  .pair-showcase{gap:7px}
+  .pair-sample{padding:6px}
+  .pair-label{font-size:6px}
+  .pair-sample small{font-size:7px}
+  .dataset-pipeline{grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .dataset-pipeline>i{display:none}
+  .dataset-pipeline>div{padding:5px 3px;border-bottom:1px solid #e2e4dc}
+  .dataset-pipeline>div strong{font-size:7px}
+  .science-system-diagram{min-width:0}
+}
+
+.science-mobile-flow{display:none}
+@media(max-width:650px){
+  .science-system-diagram{display:none}
+  .science-mobile-flow{display:grid;grid-template-columns:1fr;gap:7px}
+  .science-mobile-flow>div{display:grid;grid-template-columns:28px 1fr;column-gap:9px;align-items:center;padding:10px 11px;background:#f8f8f2;border:1px solid #d8dbd0}
+  .science-mobile-flow>div span{grid-row:1 / span 2;color:#c17852;font:8px var(--mono)}
+  .science-mobile-flow>div strong{color:#405346;font:10px var(--sans)}
+  .science-mobile-flow>div small{color:#7e897f;font-size:8px;line-height:1.4}
+}

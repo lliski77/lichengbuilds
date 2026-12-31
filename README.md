@@ -9,6 +9,7 @@ A responsive, project-first engineering portfolio for Licheng Liu. The site focu
 - An interactive OLED expression demo with Idle, Happy, and Wow settings.
 - Pointer tilt on the fabrication visual, plus scroll reveals on project cards.
 - `projects/` — five project case-study READMEs and documented reference code.
+- A `Currently Working On` section covering Mission Possible CAD/fabrication, iMAPLe RGB-thermal dataset quality control, and independent science-fair experimental planning.
 - `DEPLOY.md` — deployment and asset notes.
 
 The original 592×1128 portrait is displayed only in the About section, at its natural proportions and without image filters. Social preview metadata uses the existing `assets/images/og.png`.
@@ -28,4 +29,4 @@ The original repository did not contain the sketches/scripts used for the filmed
 
 ## Interactive fabrication visual
 
-The hero printer is a lightweight HTML/CSS animation, not a live printer feed or a calibrated 3D model. Visitors can pause or restart its motion, tilt the scene with a mouse, and change the OLED face expression shown on the miniature printed enclosure. Motion respects the user's reduced-motion setting.
+The hero printer is a lightweight HTML/CSS animation, not a live printer feed or a calibrated 3D model. The current-work section uses original SVG diagrams: the RGB/thermal pair is illustrative, and the science-fair schematic describes a proposed system rather than a built apparatus. Visitors can pause or restart its motion, tilt the scene with a mouse, and change the OLED face expression shown on the miniature printed enclosure. Motion respects the user's reduced-motion setting.
