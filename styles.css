@@ -410,3 +410,21 @@ h1,h2,h3,p{margin-top:0}
   .science-mobile-flow>div strong{color:#405346;font:10px var(--sans)}
   .science-mobile-flow>div small{color:#7e897f;font-size:8px;line-height:1.4}
 }
+
+
+/* Mission Possible — original CAD screenshot gallery */
+.current-visual-gallery{background:#eff0e9}
+.mission-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.mission-gallery-item{display:flex;flex-direction:column;min-width:0;margin:0;background:#f8f8f2;border:1px solid #d9ddd2;overflow:hidden}
+.mission-gallery-item img{display:block;width:100%;height:210px;padding:7px;object-fit:contain;background:#fff}
+.mission-gallery-item figcaption{display:flex;align-items:flex-start;gap:8px;min-width:0;padding:10px;border-top:1px solid #e0e2d9}
+.mission-gallery-item figcaption>span{padding-top:1px;color:#c17852;font:8px var(--mono)}
+.mission-gallery-item figcaption div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mission-gallery-item strong{color:#34493a;font:8px/1.35 var(--mono);letter-spacing:.035em}
+.mission-gallery-item small{color:#7c857b;font-size:9px;line-height:1.45}
+@media(max-width:650px){
+  .mission-gallery{grid-template-columns:1fr;gap:8px}
+  .mission-gallery-item img{height:230px}
+  .mission-gallery-item strong{font-size:9px}
+  .mission-gallery-item small{font-size:10px}
+}
