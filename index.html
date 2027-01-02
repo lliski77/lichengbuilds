@@ -268,12 +268,14 @@
           <article class="current-entry current-entry-imaple" id="imaple-research" data-reveal>
             <div class="current-entry-copy">
               <div class="current-meta">
-                <span class="current-stage current-stage-research">RESEARCH CONTRIBUTION</span>
-                <span class="current-category">RGB-THERMAL COMPUTER VISION</span>
+                <span class="current-stage current-stage-research">ONGOING RESEARCH</span>
+                <span class="current-category">RGB-THERMAL AERIAL OBJECT DETECTION</span>
               </div>
-              <h3 class="current-title">iMAPLe Lab <span>/ Dataset Quality Control</span></h3>
-              <p class="current-lead">Preparing paired RGB-thermal imagery for a downstream computer-vision research workflow.</p>
-              <p class="current-detail">I audited 21,839 paired RGB-thermal images, identified and corrected six thermal annotation issues while preserving the corresponding image pairs, and organized the dataset for subsequent GPU model training. My contribution focused on dataset quality control and preparation, not developing the entire detection model.</p>
+              <h3 class="current-title">iMAPLe Lab <span>/ RGB-T Drone Detection</span></h3>
+              <p class="current-lead">Investigating how visible-light and thermal imagery can be combined to improve the detection of drones, birds, and aircraft in aerial imagery.</p>
+              <p class="current-detail">I prepared the LRDD-Mini paired RGB-thermal dataset by auditing 21,839 image pairs, addressing six problematic thermal annotation files while preserving RGB/IR pairing, and checking image-label correspondence. I also adapted the existing CFT (Cross-Modality Fusion Transformer) implementation for the dataset, debugged its data-loading and training workflow, completed a small pipeline smoke test, and prepared a reproducible handoff for lab-server evaluation.</p>
+               <p class="current-detail">I also began examining RGB/thermal annotation alignment, a potential issue for multimodal fusion that requires further investigation.</p>
+               <p class="current-stage-note"><strong>Current stage:</strong> ongoing dataset analysis and method evaluation. In 2027, the lab plans to examine the accumulated data and initial model evaluations more deeply, using existing methods such as CFT as starting points for further experiments. The broader goal is to work toward more reliable aerial-object detection, especially for drones. The research direction is still being developed, and no final model or demonstrated performance improvement has been established.</p>
               <div class="current-metrics">
                 <div class="current-metric">
                   <strong>21,839</strong>
@@ -281,14 +283,14 @@
                 </div>
                 <div class="current-metric">
                   <strong>6</strong>
-                  <span>thermal annotation issues corrected</span>
+                  <span>thermal annotation cases addressed</span>
                 </div>
               </div>
             </div>
 
             <div class="current-visual current-visual-dataset">
               <div class="current-visual-heading">
-                <span>PAIRED DATA → TRAINING PREPARATION</span>
+                <span>DATA PREPARATION → MODEL EVALUATION</span>
                 <span>ILLUSTRATIVE ONLY</span>
               </div>
               <div class="pair-showcase">
@@ -331,9 +333,9 @@
                 <i aria-hidden="true">→</i>
                 <div><span>02</span><strong>Annotation QC</strong></div>
                 <i aria-hidden="true">→</i>
-                <div><span>03</span><strong>Data preparation</strong></div>
+                <div><span>03</span><strong>CFT adaptation</strong></div>
                 <i aria-hidden="true">→</i>
-                <div><span>04</span><strong>GPU training input</strong></div>
+                <div><span>04</span><strong>Model evaluation</strong></div>
               </div>
               <p class="current-visual-note">Schematic visualization, not actual lab frames, annotations, or a sample of the research dataset.</p>
             </div>
