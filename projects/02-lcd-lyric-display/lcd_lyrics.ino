@@ -1,16 +1,10 @@
 /*
-  16x2 LCD Lyric Display — documented reference implementation
-  Reconstructed for this portfolio; not the original filmed-build sketch.
-
-  Board: Arduino Uno
-  Library: LiquidCrystal (included with the Arduino AVR core)
-
-  Replace the sample cue text with text you have permission to display.
-  Tune each duration against the audio. Each row must fit the 16-column LCD.
+  Reference sketch for the Arduino Uno and 16x2 LCD project.
+  The pin map and cue text are examples, not the original source.
 */
 #include <LiquidCrystal.h>
 
-// Example pin map only. Verify against the actual LCD wiring.
+// Example LCD pin map; check your wiring.
 LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
 struct Cue {
@@ -19,8 +13,7 @@ struct Cue {
   unsigned long durationMs;
 };
 
-// Text is intentionally generic. Keep each row at 16 characters or fewer.
-const Cue cues[] = {
+ const Cue cues[] = {
   {"Your own text", "Cue number one", 2200},
   {"Replace this line", "Cue number two", 2600},
   {"Timed display", "Cue number three", 2400},
