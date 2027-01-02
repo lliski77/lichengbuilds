@@ -1,12 +1,6 @@
 /*
-  Animated Eyes + Pong — documented reference implementation
-
-  IMPORTANT:
-  - This is reconstructed reference code, not the original sketch from the video.
-  - Verify every pin against your actual wiring before uploading.
-  - Display: 128x64 SSD1306 I2C OLED (address commonly 0x3C).
-
-  Libraries: Adafruit GFX, Adafruit SSD1306
+  Reference sketch for the ESP32 animated eyes and Pong project.
+  Assumes a 128x64 SSD1306 OLED. Check the example pins before uploading.
 */
 #include <Wire.h>
 #include <math.h>
@@ -18,7 +12,7 @@ constexpr int SCREEN_H = 64;
 constexpr int OLED_RESET = -1;
 Adafruit_SSD1306 display(SCREEN_W, SCREEN_H, &Wire, OLED_RESET);
 
-// Example ESP32 pins only. Change these to match your build.
+// Example pins. Check them against your wiring.
 constexpr int PIN_BUTTON_EXPRESSION = 32;
 constexpr int PIN_BUTTON_MODE = 33;
 constexpr int PIN_JOYSTICK_X = 34;
@@ -35,8 +29,7 @@ bool lastExpressionButton = HIGH;
 bool lastModeButton = HIGH;
 unsigned long lastFrame = 0;
 
-// Pong state
-float ballX = 64.0f, ballY = 32.0f;
+ float ballX = 64.0f, ballY = 32.0f;
 float ballVX = BALL_SPEED_X, ballVY = BALL_SPEED_Y;
 int playerY = 25;
 int computerY = 25;
@@ -72,7 +65,7 @@ void drawEyePair() {
     display.fillCircle(rightX + 15 + lookX, pupilY, 5, SSD1306_BLACK);
   }
 
-  // Small expression label makes the button action visible during testing.
+  // Show the current expression name.
   const char *labels[] = {"hello", "happy", "look left", "look right", "sleepy"};
   display.setTextSize(1);
   display.setTextColor(SSD1306_WHITE);
@@ -89,14 +82,12 @@ void resetBall(int direction) {
 }
 
 void updatePong() {
-  // Joystick vertical axis controls the player paddle. Reverse the mapping if
-  // your joystick moves the paddle in the opposite direction.
+  // Move the paddle with the joystick. Reverse the map if needed.
   int rawY = analogRead(PIN_JOYSTICK_Y);
   playerY = map(rawY, 0, 4095, 2, SCREEN_H - 18);
   playerY = constrain(playerY, 2, SCREEN_H - 18);
 
-  // Simple computer opponent follows the ball with a small amount of lag.
-  int targetY = static_cast<int>(ballY) - 7;
+   int targetY = static_cast<int>(ballY) - 7;
   if (computerY < targetY) computerY += 1;
   if (computerY > targetY) computerY -= 1;
   computerY = constrain(computerY, 2, SCREEN_H - 18);
@@ -105,8 +96,7 @@ void updatePong() {
   ballY += ballVY;
   if (ballY <= 3 || ballY >= SCREEN_H - 4) ballVY *= -1.0f;
 
-  // Player paddle at x=7, computer paddle at x=118.
-  if (ballVX < 0 && ballX <= 11 && ballY >= playerY - 2 && ballY <= playerY + 18) {
+   if (ballVX < 0 && ballX <= 11 && ballY >= playerY - 2 && ballY <= playerY + 18) {
     ballVX = fabs(ballVX);
     ballVY += (ballY - (playerY + 8)) * 0.035f;
   }
