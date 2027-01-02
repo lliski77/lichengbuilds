@@ -1,15 +1,11 @@
-# Deployment and maintenance
+# Publishing the site
 
-This portfolio is published with GitHub Pages from the repository root on the `main` branch.
+GitHub Pages publishes this site from the `main` branch, using the repository root.
 
-## Media assets
+Keep these folders when changing the site:
 
-The website uses the five original demonstration videos and poster images in `assets/videos/` and `assets/posters/`. Preserve those directories when updating the site. The social preview image is `assets/images/og.png`.
+- `assets/videos/` — project demo videos
+- `assets/posters/` — video poster images
+- `assets/images/` — site images
 
-The original 592×1128 personal portrait is stored at `assets/images/licheng-about.webp` and shown only in the About section with its natural aspect ratio. It is not used as the social-preview image.
-
-## Project source notes
-
-The original repository did not contain the source files used for the filmed builds. The code in `projects/` is documented reference code reconstructed from the available descriptions and footage, not recovered copies of the original sketches or tutorial scripts.
-
-Before using any sketch on hardware, check the pin map and display/controller model against the actual build. The reference code has not been bench-tested on the original electronics.
+The code in `projects/` is reference code, not recovered source from the original builds. See the project READMEs for the pin maps, library assumptions, and setup notes. The sketches have not been tested on the original hardware.
