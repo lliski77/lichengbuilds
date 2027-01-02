@@ -1,13 +1,6 @@
 /*
-  LCD Dino Game — documented reference implementation
-  Reconstructed for this portfolio; not the original filmed-build sketch.
-
-  Board: Arduino Uno
-  Display: 16x2 HD44780-compatible LCD
-  Controls: analog joystick Y axis + optional restart button
-  Library: LiquidCrystal
-
-  Verify the sample pin map before uploading. Joystick direction varies.
+  Reference sketch for the LCD Dino Game.
+  Pin assignments and joystick threshold are examples.
 */
 #include <LiquidCrystal.h>
 
@@ -35,16 +28,14 @@ unsigned long jumpStartedAt = 0;
 unsigned long lastFrameAt = 0;
 
 void printScore() {
-  // Keep the left side of the top row free for the jumping dinosaur.
-  lcd.setCursor(10, 0);
+   lcd.setCursor(10, 0);
   lcd.print("S:");
   lcd.print(score);
   lcd.print("   ");
 }
 
 void renderFrame() {
-  // Clear only the two rows, then redraw the tiny scene.
-  for (int col = 0; col < 16; col++) {
+   for (int col = 0; col < 16; col++) {
     lcd.setCursor(col, 0); lcd.print(' ');
     lcd.setCursor(col, 1); lcd.print(' ');
   }
@@ -110,7 +101,7 @@ void loop() {
       obstacleX = 15;
       score++;
     }
-    // Collision at the player's column if the dinosaur is still on the floor.
+    // The cactus hits the dino if it is still on the ground.
     if (obstacleX == 1 && !jumping) {
       gameOver = true;
     }
