@@ -1,13 +1,6 @@
 /*
-  OLED Lyric Display — documented reference implementation
-  Reconstructed for this portfolio; not the original filmed-build sketch.
-
-  Board: ESP32
-  Display assumption: 128x64 SSD1306 I2C OLED (often 0x3C)
-  Libraries: Adafruit GFX, Adafruit SSD1306
-
-  Replace the generic cue text with text you have permission to display.
-  Tune the cue durations against your audio. Verify pins and display controller.
+  Reference sketch for the ESP32 OLED cue display.
+  Assumes a 128x64 SSD1306 at I2C address 0x3C.
 */
 #include <Wire.h>
 #include <Adafruit_GFX.h>
@@ -24,7 +17,7 @@ struct Cue {
   uint32_t durationMs;
 };
 
-// Placeholder text only. Replace with your own licensed/authorized cues.
+// Replace these sample cues with your own text.
 const Cue cues[] = {
   {"Your own text", 2200},
   {"A second line", 2600},
@@ -53,7 +46,7 @@ void renderCue(size_t index) {
   display.print("OLED / TIMED DISPLAY");
   display.drawFastHLine(4, 15, 120, SSD1306_WHITE);
 
-  // Short horizontal reveal gives the static text a modest transition.
+  // Reveal the text one character at a time.
   const char *line = cues[index].text;
   const size_t length = strlen(line);
   size_t visibleChars = 0;
@@ -70,7 +63,7 @@ void renderCue(size_t index) {
 }
 
 void setup() {
-  Wire.begin(); // Standard ESP32 I2C defaults on many boards are GPIO 21/22.
+  Wire.begin();
   if (!display.begin(SSD1306_SWITCHCAPVCC, OLED_ADDRESS)) {
     while (true) delay(100);
   }
