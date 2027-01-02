@@ -29,6 +29,7 @@ def count_fingers(hand_landmarks, handedness: str) -> int:
 
     thumb_tip = points[4]
     thumb_ip = points[3]
+    # The webcam frame is mirrored, so thumb direction depends on the hand label.
     if handedness == "Right":
         thumb_is_up = thumb_tip.x < thumb_ip.x
     else:
