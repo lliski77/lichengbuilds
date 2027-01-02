@@ -1,10 +1,6 @@
 /*
-  LED Hand Tracking — Arduino serial receiver reference implementation
-  Reconstructed for this portfolio; not the original filmed-build sketch.
-
-  Arduino Uno receives a digit 0..5 over USB serial and lights the first N LEDs.
-  Example wiring: LEDs on D2..D6, each with an appropriate series resistor.
-  Match BAUD_RATE to the Python script.
+  Reference Arduino sketch for the hand-tracking project.
+  Receives 0-5 over serial and lights that many LEDs on D2-D6.
 */
 constexpr unsigned long BAUD_RATE = 9600;
 const uint8_t LED_PINS[] = {2, 3, 4, 5, 6};
@@ -31,7 +27,7 @@ void loop() {
     if (received >= 0 && received <= LED_COUNT) {
       showFingerCount(static_cast<uint8_t>(received));
     }
-    // Discard the remainder of this line so the next parse begins cleanly.
+    // Clear the rest of this line.
     while (Serial.available() > 0) {
       char ch = static_cast<char>(Serial.read());
       if (ch == '\n') break;
